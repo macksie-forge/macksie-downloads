@@ -15,11 +15,20 @@ Macksie is a free, open, ad-free personal operating system and community built f
 | Platform | Status | Download / Link |
 | --- | --- | --- |
 | **Web OS** (any browser) | Live | [https://macksie.com](https://macksie.com) |
-| **Android App** (`.apk`) | Live (`v1.2.0`) | [Download macksie.apk](https://macksie.com/os/android/macksie.apk) |
-| **MacksieOS** (PC / Laptop OS) | Live (`20261225.7`) | Signed updates at `https://macksie.com/os/stable` (fresh USB ISO coming in `.8`) |
+| **Android App** (`.apk`) | Live (`v1.3.0`) | [Download macksie.apk](https://macksie.com/os/android/macksie.apk) |
+| **MacksieOS** (PC / Laptop OS) | Live (`20261225.8`) | Signed updates at `https://macksie.com/os/stable` (USB ISO `20261225.8` built for low-end and high-end PCs) |
 | **Linux Desktop App** | In progress | Included in MacksieOS; standalone Linux installer coming soon |
 | **Windows Desktop App** | Planned | Coming soon |
 | **Macksie TV** (Android TV / Google TV) | Planned | Coming soon |
+
+---
+
+## What Is New in MacksieOS 20261225.8 & Android 1.3.0
+- **Outer-Space Morpho Butterfly:** All 16 Via Lactea hexagons touch edge-to-edge around the circular Round Table across the web OS, Android app, boot splash, and sign-in screen.
+- **Guest Mode & Screen SOS:** Sign in as a guest right from the login screen, or tap `Super+P` 5 times to force safe mirroring across all monitors if a screen goes blank.
+- **Lightweight Mode for Older PCs:** Tuned `zstd` compressed RAM swap and automatic shadow-free mode on low-RAM machines.
+- **Macksie Mesh VPN & Files:** Built-in Mesh VPN & network data usage tray panel, plus Samba (SMB), FTP/SFTP, and torrent downloads in Files.
+- **Unified Faire & World Towns:** 4 clean aisles (Apps, Market, Cloud & Compute, My Studio), live Shop Website Maker, APK hosting with maker claims, and a touchable World Towns hub linking Faire, Commons, Atlas, Plaza, and Tavern.
 
 ---
 
@@ -32,4 +41,4 @@ Macksie is a free, open, ad-free personal operating system and community built f
 ---
 
 ## Found a Bug or Need Help?
-Open **Commons** on [macksie.com/commons](https://macksie.com/commons) or reach out inside **Dispatch**.
+Open **Commons** on [macksie.com/commons/bugs](https://macksie.com/commons/bugs) or reach out inside **Dispatch**.
