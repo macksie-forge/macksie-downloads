@@ -1,44 +1,46 @@
 # Macksie
 
-**Yours, wherever you sign in.**
+**Your digital world, wherever you sign in.**
 
-Macksie is a free, open, ad-free personal operating system and community built for everyone: email, chat, files, photos, music, videos, books, maps, games, and a marketplace where makers keep 100% of their sales.
+Macksie brings a personal desktop and community together: conversations, files, calendar, photos, music, video, maps, games, knowledge, and apps. Its Butterfly is the home screen, with a customizable grid and a desktop mode.
 
-- **Use Macksie right now in your browser:** [https://macksie.com](https://macksie.com)
-- **Read the Charter:** [https://macksie.com/charter](https://macksie.com/charter)
-- **Public financial books (20% of profits go to the Round Table):** [https://macksie.com/money#books](https://macksie.com/money#books)
+[Open Macksie in your browser](https://macksie.com) · [Read the Charter](https://macksie.com/charter)
 
----
+## Official downloads
 
-## Official Downloads
-
-| Platform | Status | Download / Link |
+| Platform | Current public availability | Official page |
 | --- | --- | --- |
-| **Web OS** (any browser) | Live | [https://macksie.com](https://macksie.com) |
-| **Android App** (`.apk`) | Live (`v1.3.0`) | [Download macksie.apk](https://macksie.com/os/android/macksie.apk) |
-| **MacksieOS** (PC / Laptop OS) | Live (`20261225.8`) | Signed updates at `https://macksie.com/os/stable` (USB ISO `20261225.8` built for low-end and high-end PCs) |
-| **Linux Desktop App** | In progress | Included in MacksieOS; standalone Linux installer coming soon |
-| **Windows Desktop App** | Planned | Coming soon |
-| **Macksie TV** (Android TV / Google TV) | Planned | Coming soon |
+| **Web** | Available now | [macksie.com](https://macksie.com) |
+| **Android** | 1.6.0 APK · Android 8 or later | [Download and instructions](https://macksie.com/get/android) |
+| **MacksieOS** | 20261226.2 public USB install image | [Download and installation guide](https://macksie.com/get/macksieos) |
+| **Linux standalone, Windows, Android TV and Wear OS** | No separately verified public download listed here | Check the official downloads pages for future releases |
 
----
+The official download pages provide the current files, release notes and SHA-256 checksums. Installed MacksieOS systems can receive signed updates separately from the USB image.
 
-## What Is New in MacksieOS 20261225.8 & Android 1.3.0
-- **Outer-Space Morpho Butterfly:** All 16 Via Lactea hexagons touch edge-to-edge around the circular Round Table across the web OS, Android app, boot splash, and sign-in screen.
-- **Guest Mode & Screen SOS:** Sign in as a guest right from the login screen, or tap `Super+P` 5 times to force safe mirroring across all monitors if a screen goes blank.
-- **Lightweight Mode for Older PCs:** Tuned `zstd` compressed RAM swap and automatic shadow-free mode on low-RAM machines.
-- **Macksie Mesh VPN & Files:** Built-in Mesh VPN & network data usage tray panel, plus Samba (SMB), FTP/SFTP, and torrent downloads in Files.
-- **Unified Faire & World Towns:** 4 clean aisles (Apps, Market, Cloud & Compute, My Studio), live Shop Website Maker, APK hosting with maker claims, and a touchable World Towns hub linking Faire, Commons, Atlas, Plaza, and Tavern.
+### Android
 
----
+The current public APK is **1.6.0**, available directly from Macksie. It separates the regular app from the optional Macksie Home launcher. Android controls installation and permissions.
 
-## Core Promises
-- **25 GB free encrypted Vault** for every account (automatic client-side lock with a printable Recovery Sheet).
-- **Zero ads, zero tracking, zero AI-generated content.**
-- **Zero Macksie cut on sales & tips:** Creators and Faire sellers receive payments directly via Stripe Connect or Bitcoin/Lightning.
-- **Kids accounts:** Strictly separated, read-only Commons exploration, and Kin-only chat controlled by parents.
+### MacksieOS
 
----
+Try the system using a spare USB stick before installing it. **Back up your existing files first.** Writing the image erases the USB stick, and installation can erase the destination disk. Check Wi-Fi, sound and display compatibility before installing.
 
-## Found a Bug or Need Help?
-Open **Commons** on [macksie.com/commons/bugs](https://macksie.com/commons/bugs) or reach out inside **Dispatch**.
+## Explore the ecosystem
+
+- [Plaza](https://macksie.com/plaza) — public posts and conversations
+- [Dispatch](https://macksie.com/dispatch) — messaging and mail
+- [Vault](https://macksie.com/vault) — files and storage
+- [Steward](https://macksie.com/steward) — calendar, tasks and notes
+- [Harp](https://macksie.com/harp) and [Ivy](https://macksie.com/ivy) — audio and video
+- [Atlas](https://macksie.com/atlas) — maps and places
+- [Melee](https://macksie.com/melee) — games
+- [Commons](https://macksie.com/commons) — community knowledge, including [The Labyrinth](https://macksie.com/commons/labyrinth)
+- [Faire](https://macksie.com/faire) — software discovery and marketplace
+
+Features and permissions vary by device and account. Check actual availability in the app rather than assuming every capability is available on every platform.
+
+## Help and feedback
+
+Use [Commons](https://macksie.com/commons) to explore and discuss the project. If you report an installation issue, include the Macksie version, device model, operating system and the exact error. Please do not include passwords, recovery codes, private files or payment information.
+
+This repository is the public downloads and documentation directory. Use the official site to obtain releases and check current system requirements.
